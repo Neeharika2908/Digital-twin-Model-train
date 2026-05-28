@@ -1,0 +1,35 @@
+# Virtual Environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files
+datasets/
+*.csv
+*.zip
+*.parquet
+*.h5
+
+# Models
+models/*.pkl
+models/*.joblib
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+
+datasets/
+venv/
+__pycache__/
+*.pyc
